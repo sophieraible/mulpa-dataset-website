@@ -493,7 +493,6 @@ export default function Home() {
         <a className="brand" href="#top" aria-label="MULPA home"><img className="header-logo" src={`${assetBasePath}/maastricht-university-logo.png`} alt="Maastricht University" /></a>
         <nav aria-label="Main navigation"><a href="#montage">Montage</a><a href="#participants">Participants</a><a href="#tasks">Tasks</a><a href="#physiology">Physiology</a><a href="#signals">Example</a><a href="#viewer">Viewer</a><a href="#cite">Cite</a></nav>
         <div className="header-actions">
-          <a className="button button-small button-outline" href="https://neurojson.org/wiki/index.cgi?register/fNIRS_Open_Dataset_Contest_2026_Vote" target="_blank" rel="noreferrer">Vote for MULPA</a>
           <a className="button button-small" href="https://zenodo.org/records/21033499" target="_blank" rel="noreferrer">Open dataset</a>
         </div>
       </header>
